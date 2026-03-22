@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeepTrust | Digital Forgery Detection</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-shield-alt"></i> DeepTrust</h1>
+            <p>AI-Powered Image Authenticity Detector</p>
+        </header>
+
+        <main>
+            <div class="upload-box" id="upload-area">
+                <i class="fas fa-cloud-upload-alt fa-3x"></i>
+                <p>Drag & Drop your image here or <span>Browse</span></p>
+                <input type="file" id="imageInput" accept="image/*" hidden>
+            </div>
+
+            <div class="preview-container" id="previewContainer" style="display: none;">
+                <img id="imagePreview" src="" alt="Image Preview">
+                <div class="scan-line"></div>
+            </div>
+
+            <button id="scanBtn" class="btn" disabled>
+                <i class="fas fa-search"></i> SCAN FOR FORGERY
+            </button>
+
+            <div id="loading" class="hidden">
+                <div class="spinner"></div>
+                <p>Analyzing Compression Artifacts...</p>
+            </div>
+
+            <div id="result" class="result-box hidden">
+                <h2 id="resultTitle">DETECTING...</h2>
+                <div class="confidence-bar">
+                    <div id="confidenceFill" class="fill"></div>
+                </div>
+                <p id="confidenceText">Confidence: 0%</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by CNN & Error Level Analysis (ELA)</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
