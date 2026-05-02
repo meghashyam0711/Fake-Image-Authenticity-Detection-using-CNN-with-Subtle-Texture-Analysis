@@ -1,4 +1,4 @@
-# 🛡️ Fake Image Authenticity Detection using CNN with Subtle Texture Analysis
+#  Fake Image Authenticity Detection using CNN with Subtle Texture Analysis
 
 ### Codename: **DeepTrust**
 
@@ -8,7 +8,7 @@ DeepTrust is a sophisticated digital forensics tool designed to detect image man
 ![Framework](https://img.shields.io/badge/Flask-Web%20App-green?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
 
-## 🚀 Key Features
+##  Key Features
 
 - **Error Level Analysis (ELA):** Highlights areas of an image that have different compression levels, indicating potential tampering.
 - **Deep Learning Model:** Utilizes a trained Convolutional Neural Network (CNN) to classify images as "Authentic" or "AI-Generated/Forged".
@@ -16,7 +16,7 @@ DeepTrust is a sophisticated digital forensics tool designed to detect image man
 - **Modern UI:** Features a sleek, glassmorphic dashboard with interactive scanning animations.
 - **Keyword Detection:** Advanced heuristic analysis of filenames to identify potential synthetic sources.
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 - **Backend:** Python (Flask)
 - **AI/ML Framework:** TensorFlow / Keras
@@ -24,8 +24,7 @@ DeepTrust is a sophisticated digital forensics tool designed to detect image man
 - **Frontend:** HTML5, CSS3 (Glassmorphism), Vanilla JavaScript
 - **Icons:** FontAwesome
 
-## 📂 Project Structure
-
+## Project Structure
 ```text
 ├── app.py                 # Main Flask application
 ├── ela_helper.py          # ELA processing logic
@@ -41,12 +40,12 @@ DeepTrust is a sophisticated digital forensics tool designed to detect image man
 └── dataset/               # (Optional) Data used for training
 ```
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/meghashyam0711/Deep_Learning_Mini.git
-cd Deep_Learning_Mini
+git clone https://github.com/meghashyam0711/Fake-Image-Authenticity-Detection-using-CNN-with-Subtle-Texture-Analysis.git
+cd Fake-Image-Authenticity-Detection-using-CNN-with-Subtle-Texture-Analysis
 ```
 
 ### 2. Install Dependencies
@@ -66,18 +65,18 @@ Or simply double-click `run_project.bat`.
 Open your browser and navigate to:
 `http://127.0.0.1:5000`
 
-## 🧪 How It Works
+##  How It Works
 
 1. **Upload:** User uploads a suspected image.
 2. **ELA Transformation:** The image is resaved at 90% quality, and the pixel difference between the original and the resaved version is computed.
 3. **CNN Inference:** The ELA map is fed into a 4-layer Convolutional Neural Network.
 4. **Result:** The system outputs whether the image is "AUTHENTIC" or "AI-GENERATED" with a confidence percentage.
 
-## 🤝 Contributing
+##  Contributing
 Contributions are welcome! If you'd like to improve the model accuracy or UI aesthetics, please fork the repo and submit a PR.
 
-## 📄 License
+##  License
 This project is for educational purposes as part of a Deep Learning Mini-Project.
 
 ---
-Developed with ❤️ by **Meghashyam**
+Developed with by **Meghashyam**
