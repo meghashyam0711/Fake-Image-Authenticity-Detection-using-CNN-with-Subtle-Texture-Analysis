@@ -4,7 +4,10 @@ venv/
 env/
 .env
 dataset/
-model/
+model/*.h5
+model/*.bak
+model/*.log
+!model/*.py
 static/uploads/*
 !static/uploads/.gitkeep
 temp_resaved.jpg
